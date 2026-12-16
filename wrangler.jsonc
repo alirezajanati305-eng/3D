@@ -1,3 +1,4 @@
+a
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "3d",
